@@ -1,0 +1,21 @@
+UN UNIVERSO PARA ANAI · V0.7
+
+Incluye:
+- 15 capítulos románticos que avanzan manualmente.
+- Cuatro fotografías personales distribuidas a lo largo del recorrido.
+- La cuarta fotografía vuelve a aparecer enmarcada en el capítulo final.
+- Una estrella viajera visible durante todos los capítulos; se desplaza con cada avance.
+- HTML, CSS y JavaScript separados.
+- Fondos espaciales y campo de tulipanes.
+
+Estructura:
+index.html
+css/style.css
+js/app.js
+assets/galaxia.jpg
+assets/campo-tulipanes.jpg
+assets/recuerdo-01.webp ... recuerdo-04.webp
+
+Uso:
+Extrae el ZIP completo y abre index.html en Chrome, Edge o Firefox.
+No separes los archivos ni muevas la carpeta assets.
